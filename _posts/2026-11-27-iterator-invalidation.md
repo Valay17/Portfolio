@@ -5,7 +5,7 @@ date: 2026-11-27
 domain: stl
 permalink: /blog/stl/iterator-invalidation/
 github: "https://github.com/Valay17/Cpp-Journal/tree/main/stl/iterator-invalidation"
-linkedin: "https://linkedin.com/in/SaitwadekarValay"
+linkedin: "https://www.linkedin.com/posts/activity-7532126355530899456-e7Uu"
 ---
 
 Push elements onto the end of a `std::deque` and every iterator you held before is invalid. Keep using one anyway and, for a while, nothing happens. It returns correct values, step after step, until the address sanitizer stops the program in the middle of the loop. A `std::vector` can be wrong with no report at all: erase the first element and an iterator that pointed at the third now points at the fourth. This post follows both cases down into the implementation, to see why a stale iterator works until it does not, and which tools can see it.
