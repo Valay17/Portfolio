@@ -5,7 +5,7 @@ date: 2026-12-01
 domain: compiler
 permalink: /blog/compiler/extern-template/
 github: "https://github.com/Valay17/Cpp-Journal/tree/main/compiler/extern-template"
-linkedin: "https://linkedin.com/in/SaitwadekarValay"
+linkedin: "https://www.linkedin.com/posts/saitwadekarvalay_cpp-systems-lowlevel-share-7533254395661234176-vqGd/"
 ---
 
 A template used with 10 types in 40 source files gets compiled 400 times, and the final binary keeps 10. The other 390 copies are built, optimized, written into object files and then thrown away by the linker. The cost never shows up in the binary, only in the build. `extern template` is the standard tool for removing that repeated work, and it comes with upkeep and a side effect on inlining. This post counts the copies in the object files, shows what the declaration changes, and covers the two ways it goes wrong without telling you.
