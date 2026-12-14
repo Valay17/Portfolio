@@ -5,7 +5,7 @@ date: 2026-12-07
 domain: language
 permalink: /blog/language/evaluation-order/
 github: "https://github.com/Valay17/Cpp-Journal/tree/main/language/evaluation-order"
-linkedin: "https://linkedin.com/in/SaitwadekarValay"
+linkedin: "https://www.linkedin.com/posts/saitwadekarvalay_cpp-systems-lowlevel-share-7535796049261572096-l0EZ/"
 ---
 
 The same parsing code returns an id of 69 on Clang and 16779008 on GCC, and both results are correct C++. The code reads a record from a byte buffer with `std::make_tuple(read<Ts>()...)`. The pack expands into the argument list of a function call, and the standard leaves the order in which a call's arguments are evaluated open. When each read moves a shared position in the buffer, the order decides which bytes each field gets. This post shows the two compilers diverging, what the standard guarantees and what it does not, and the two constructs that give a fixed order.
